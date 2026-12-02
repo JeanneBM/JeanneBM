@@ -46,7 +46,7 @@ A RAG assistant for document Q&A. The Python client checks citations against the
 
 **Stack:** Python · kubectl (read-only evidence collection) · kind (test cluster) · Azure OpenAI / OpenAI (optional LLM mode)
 
-Read-only diagnosis with explicit rules, an LLM and a rules-first cascade. The original kind pilot recorded **24/24 rules-baseline attempts**. The completed second phase returned **NOT_SUITABLE**. In a [60-case synthetic laboratory study](https://github.com/JeanneBM/aks-readiness-diagnostic-agent/blob/main/eval/2026-11-30-phase3-lab/REPORT.md), GPT-4.1 classified **58/60** causes correctly versus **22/60** for the frozen script, but two model control errors and methodological limits left the gate at **NO_STRONG_ADVANTAGE**. Live AKS and independent held-out validation remain open.
+Read-only diagnosis comparing explicit rules, an LLM and a guarded cascade. In the [final 60-case synthetic study](https://github.com/JeanneBM/aks-readiness-diagnostic-agent/blob/main/eval/2026-12-02-phase4/REPORT.md), strong and maintained rules each scored **56/60 supported-correct**, the cascade **55/60** and the raw model **48/60**. The verdict was **NO_PRACTICAL_ADVANTAGE** on this cohort. Control-safety requirements were unmet, and live AKS validation remains open.
 
 ### [DevOps Platform Lab — Local](https://github.com/JeanneBM/devops-platform-lab-local)
 

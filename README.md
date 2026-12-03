@@ -46,7 +46,7 @@ A RAG assistant for document Q&A. The Python client checks citations against the
 
 **Stack:** Python · kubectl (read-only evidence collection) · kind (test cluster) · Azure OpenAI / OpenAI (optional LLM mode)
 
-Read-only diagnosis comparing explicit rules, an LLM and a guarded cascade. In the [final 60-case synthetic study](https://github.com/JeanneBM/aks-readiness-diagnostic-agent/blob/main/eval/2026-12-02-phase4/REPORT.md), strong and maintained rules each scored **56/60 supported-correct**, the cascade **55/60** and the raw model **48/60**. The verdict was **NO_PRACTICAL_ADVANTAGE** on this cohort. Control-safety requirements were unmet, and live AKS validation remains open.
+Read-only diagnosis comparing explicit rules, an LLM and a guarded cascade. In the [final 60-case synthetic study](https://github.com/JeanneBM/aks-readiness-diagnostic-agent/blob/main/eval/2026-12-02-phase4/REPORT.md), strong and maintained rules each scored **56/60 supported-correct**, the cascade **55/60** and the raw model **48/60**. The verdict was **NO_PRACTICAL_ADVANTAGE** on this cohort. Control-safety requirements were unmet, and live AKS validation remains open. A separate bounded remediation module passed [three scripted integration cases on kind](https://github.com/JeanneBM/aks-readiness-diagnostic-agent/blob/main/eval/2026-12-02-remediation-kind/REPORT.md), including one approved Service-selector repair and human escalation. Live LLM repair decisions remain unvalidated.
 
 ### [DevOps Platform Lab — Local](https://github.com/JeanneBM/devops-platform-lab-local)
 

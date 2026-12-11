@@ -7,6 +7,12 @@ Wrocław, Poland · open to remote work
 
 **The model proposes. Deterministic policy authorizes. Execution is verified.**
 
+## Skills
+
+- **AI engineering:** Python, LangChain, LangGraph, RAG, Azure OpenAI, Microsoft Foundry and evaluation against deterministic baselines. I use GPT, Claude and Grok every day.
+- **Cloud and platforms:** Azure, AKS, Kubernetes, Terraform, Helm, Linux and Docker.
+- **Secure delivery:** GitHub Actions, Azure DevOps, Jenkins, GitLab CI, SonarQube, Argo CD, secrets and certificate management, workload identities and policy enforcement.
+
 ## Published
 
 ### [code-bloat-review](https://github.com/JeanneBM/code-bloat-review)
@@ -90,12 +96,6 @@ A Python library that decides, from YAML rules, whether an agent's action is all
 **Stack:** Python · Streamlit · OpenAI API · Anthropic API · SQLite
 
 GPT and Claude propose and review each other's code changes. A human makes the final decision.
-
-## Skills
-
-- **AI engineering:** Python, LangChain, LangGraph, RAG, Azure OpenAI, Microsoft Foundry and evaluation against deterministic baselines. I use GPT, Claude and Grok every day.
-- **Cloud and platforms:** Azure, AKS, Kubernetes, Terraform, Helm, Linux and Docker.
-- **Secure delivery:** GitHub Actions, Azure DevOps, Jenkins, GitLab CI, SonarQube, Argo CD, secrets and certificate management, workload identities and policy enforcement.
 
 ## Connect
 

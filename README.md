@@ -13,6 +13,14 @@ Wrocław, Poland · open to remote work
 - **Cloud and platforms:** Azure, AKS, Kubernetes, Terraform, Helm, Linux and Docker.
 - **Secure delivery:** GitHub Actions, Azure DevOps, Jenkins, GitLab CI, SonarQube, Argo CD, secrets and certificate management, workload identities and policy enforcement.
 
+## Published
+
+### [code-bloat-review](https://github.com/JeanneBM/code-bloat-review)
+
+**Stack:** Python · GitHub Actions
+
+A GitHub Action, published on GitHub Marketplace, that checks whether a codebase is more complex than its purpose requires. It returns a YES / PARTLY / NO verdict and a score from 0 to 100. [Marketplace listing](https://github.com/marketplace/actions/code-bloat-review)
+
 ## AI agents for infrastructure & delivery
 
 ### [AKS Readiness Diagnostic Agent](https://github.com/JeanneBM/aks-readiness-diagnostic-agent)
@@ -86,12 +94,6 @@ A temporary Azure lab. Terraform creates AKS and ACR, and Helm deploys Jenkins w
 **Stack:** Kubernetes (kind) · Docker · Kustomize · Flask · Java 21 · Jenkins · GitHub Actions
 
 A local Kubernetes lab with Python and Java services and Jenkins. GitHub Actions tests the apps, builds the images, deploys the lab and publishes the tested images to GHCR.
-
-### [code-bloat-review](https://github.com/JeanneBM/code-bloat-review)
-
-**Stack:** Python · GitHub Actions
-
-A GitHub Action, published on GitHub Marketplace, that checks whether a codebase is more complex than its purpose requires. It returns a YES / PARTLY / NO verdict and a score from 0 to 100. [Marketplace listing](https://github.com/marketplace/actions/code-bloat-review)
 
 ## Experiments
 

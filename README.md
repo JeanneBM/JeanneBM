@@ -22,13 +22,15 @@ A GitHub Action that reviews the whole codebase for complexity disproportionate 
 
 Two agents handle a bounded AKS recovery task: diagnosis and policy-controlled remediation, with separate identities and rollout verification. The evaluation recorded **98 outcomes**. On the comparable trials, the rules baseline passed **35/35** and the LLM-assisted variant **31/35**. [Evaluation snapshot v0.2.0](https://github.com/JeanneBM/azure-kubernetes-agentic-ops-eval/tree/v0.2.0)
 
-### [Regulatory RAG Assistant](https://github.com/JeanneBM/regulatory-rag-assistant)
+### [Regulatory RAG Assistant — archived v1](https://github.com/JeanneBM/regulatory-rag-assistant)
 
 **Stack:** Python · Azure OpenAI · [Optional LangChain + FAISS semantic search](https://github.com/JeanneBM/regulatory-rag-assistant/blob/main/langchain_rag.py)
 
 Imports the AI Act and DORA from official EU sources and generates cited answers with Azure OpenAI. In a **10-question pilot**, the system cited the expected article for **8/8 answerable questions** and abstained on **2/2 controls**. Manual review identified cases where a real quotation supported only part of a claim. [Validation report](https://github.com/JeanneBM/regulatory-rag-assistant/blob/main/evidence/regulatory-rag-validation-2026-11-09.md)
 
 [Regulatory RAG Assistant v2](https://github.com/JeanneBM/regulatory-rag-assistant-v2) is an Azure redesign with point-level quotations and claim-support verification. It also imports NIST AI RMF 1.0, the NIST Generative AI Profile and all three EU GPAI Code of Practice chapters. [Local guidance retrieval](https://github.com/JeanneBM/regulatory-rag-assistant-v2/blob/main/evidence/ai-guidance-validation-2026-11-24.md) found **9/10 expected source locators**. A [three-question Azure web smoke test](https://github.com/JeanneBM/regulatory-rag-assistant-v2/blob/main/evidence/azure-web-smoke-2026-11-25.md) produced cited answers for NIST GenAI and GPAI Copyright and a retrieval-gated abstention. Broader evaluation of all seven sources remains open. A [10-question pilot with local retrieval and Azure OpenAI](https://github.com/JeanneBM/regulatory-rag-assistant-v2/blob/main/evidence/eval-20261113T130444Z.md) cited the expected article for **7/8 answerable questions** and abstained on **2/2 controls**.
+
+[Regulatory RAG Assistant v3](https://github.com/JeanneBM/regulatory-rag-assistant-v3) continues v2 with linked exceptions, exception-aware retrieval and citation-coverage checks. On eight real-corpus cases, linking retrieved **8/8 expected exceptions**, versus **0/8** without linking. The first model-backed run failed acceptance; focused follow-ups improved citation coverage, while human fidelity review remains open. [Results and limitations](https://github.com/JeanneBM/regulatory-rag-assistant-v3#what-v3-adds-exceptions-in-other-provisions)
 
 ### [LangGraph CI Repair Agent](https://github.com/JeanneBM/langgraph-ci-repair-agent)
 

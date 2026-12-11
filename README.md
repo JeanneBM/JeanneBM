@@ -23,6 +23,12 @@ A GitHub Action, published on GitHub Marketplace, that checks whether a codebase
 
 ## AI agents for infrastructure & delivery
 
+### [Foundry Story Coder](https://github.com/JeanneBM/foundry-story-coder)
+
+**Stack:** Python · Microsoft Foundry · Codex · GitHub Actions · Docker
+
+Turns a user story into tested code and opens a draft pull request, using a Codex model in Microsoft Foundry.
+
 ### [AKS Readiness Diagnostic Agent](https://github.com/JeanneBM/aks-readiness-diagnostic-agent)
 
 **Stack:** Python · kubectl · kind · AKS · Azure OpenAI
@@ -41,12 +47,6 @@ Two AI agents with separate identities handle an AKS failure: one diagnoses it, 
 
 An agent that proposes fixes for failed CI builds, checks them against policy and tests them in isolation. A human must approve each fix before it is exported as a patch. In six scenarios built from real GitHub Actions failure logs, it fixed five and escalated the sixth, a genuine test failure, as intended.
 
-### [Foundry Story Coder](https://github.com/JeanneBM/foundry-story-coder)
-
-**Stack:** Python · Microsoft Foundry · Codex · GitHub Actions · Docker
-
-Turns a user story into tested code and opens a draft pull request, using a Codex model in Microsoft Foundry.
-
 ## RAG & knowledge systems
 
 ### [Regulatory RAG Assistant v3](https://github.com/JeanneBM/regulatory-rag-assistant-v3)
@@ -63,6 +63,12 @@ Answers questions from a document knowledge base and checks every citation again
 
 ## Agent security & observability
 
+### [Agent Monitor v2](https://github.com/JeanneBM/observability-monitor-agent-v2)
+
+**Stack:** Python · Azure OpenAI · Docker · Kubernetes (kind)
+
+Reads AI agents' logs and telemetry, without changing anything, and reports actions that break policy.
+
 ### [Agent Red-Team Harness](https://github.com/JeanneBM/agent-redteam-harness)
 
 **Stack:** Python · GitHub Actions · OWASP Top 10 for LLM Applications · MITRE ATLAS
@@ -74,12 +80,6 @@ Sends prompt-injection, data-exfiltration and unsafe-output attacks to LLM agent
 **Stack:** Python · Pydantic · YAML
 
 A Python library that decides, from YAML rules, whether an agent's action is allowed, denied, escalated or needs human approval.
-
-### [Agent Monitor v2](https://github.com/JeanneBM/observability-monitor-agent-v2)
-
-**Stack:** Python · Azure OpenAI · Docker · Kubernetes (kind)
-
-Reads AI agents' logs and telemetry, without changing anything, and reports actions that break policy.
 
 ## DevOps platforms & developer tools
 

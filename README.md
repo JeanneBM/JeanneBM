@@ -53,7 +53,7 @@ An agent that proposes fixes for failed CI builds, checks them against policy an
 
 **Stack:** Python · Azure OpenAI · Azure AI Search · Azure Container Apps · Bicep
 
-Answers questions about the EU AI Act, DORA, NIST AI RMF and the EU GPAI Code of Practice, citing the exact article. Version 3 also finds exceptions that are written in other articles: it found 8 of 8 expected exceptions, compared with 0 of 8 without this step. Human review of answer quality is still open. Earlier versions: [v2](https://github.com/JeanneBM/regulatory-rag-assistant-v2) and [v1 (archived)](https://github.com/JeanneBM/regulatory-rag-assistant).
+Answers questions about the EU AI Act, DORA, NIST AI RMF and the EU GPAI Code of Practice, citing the exact article. In the 11 December Azure test, exception linking retrieved 8 of 8 expected exceptions, compared with 2 of 8 without linking. The generated answers cited 4 of 8 expected exceptions. All 38 test cases and a web API check completed without technical errors; human review of answer quality is still open. Earlier versions: [v2](https://github.com/JeanneBM/regulatory-rag-assistant-v2) and [v1 (archived)](https://github.com/JeanneBM/regulatory-rag-assistant).
 
 ### [Azure Foundry RAG Assistant](https://github.com/JeanneBM/azure-foundry-rag-assistant)
 

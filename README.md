@@ -105,7 +105,4 @@ GPT and Claude propose and review each other's code changes. A human makes the f
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/joanna-bojko-486561224/) · [Hugging Face](https://huggingface.co/JeanneBM) · [GitLab](https://gitlab.com/JeanneBM) · [Microsoft Learn](https://learn.microsoft.com/en-us/users/joannabojko-5711/) · [Credly](https://www.credly.com/users/joannabojko/badges)
-
-<a href="https://lounge.ai/@jeannebm"><img src="https://lounge.ai/api/badge/jeannebm" alt="JeanneBM on AI Lounge"></a>
-
+[LinkedIn](https://www.linkedin.com/in/joanna-bojko-486561224/) · [Hugging Face](https://huggingface.co/JeanneBM) · [AI Lounge](https://lounge.ai/@jeannebm) · [GitLab](https://gitlab.com/JeanneBM) · [Microsoft Learn](https://learn.microsoft.com/en-us/users/joannabojko-5711/) · [Credly](https://www.credly.com/users/joannabojko/badges)
